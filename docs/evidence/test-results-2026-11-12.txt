@@ -1,0 +1,55 @@
+STWIFT English 0.2.0 — selected original verification log lines
+Recorded: 2026-11-12. Reviewed for portfolio: 2026-12-08.
+No full suite rerun was performed for the portfolio.
+Source document: VERIFICATION.txt
+Source SHA-256: 355c6a37e71f3a6240512dd490ebf297892387b8f206c5cb6f4ffb5d7f73cf46
+
+Omitted: local machine paths, process warnings and dependency build diagnostics. No application source is included.
+
+LOG: iteration2-check.log
+> stwift-english@0.2.0 check
+> stwift-english@0.2.0 typecheck
+> stwift-english@0.2.0 test
+ Test Files  4 passed (4)
+      Tests  38 passed (38)
+> stwift-english@0.2.0 build
+✓ built in 798ms
+Service worker b8cb591cd857: 32 shell assets; books downloaded on demand.
+LOG: iteration2-e2e.log
+> stwift-english@0.2.0 test:e2e
+Running 28 tests using 1 worker
+  ok  1 [desktop-chrome] › tests\e2e\cycle.spec.ts:44:1 › three adjacent lessons → three independent exits → delayed gate (6.6s)
+  ok  2 [desktop-chrome] › tests\e2e\cycle.spec.ts:94:1 › error → mandatory new example → reload → next-day transfer (948ms)
+  ok  3 [desktop-chrome] › tests\e2e\cycle.spec.ts:125:1 › explicit legacy backup and atomic migration preserve old work (821ms)
+  ok  4 [desktop-chrome] › tests\e2e\cycle.spec.ts:155:1 › reminder permission is voluntary, settings and snooze persist (721ms)
+  ok  5 [desktop-chrome] › tests\e2e\cycle.spec.ts:178:1 › granted reminder calls browser notification once and does not repeat on state changes (840ms)
+  ok  6 [desktop-chrome] › tests\e2e\learning.spec.ts:32:1 › diagnosis → pilot → persistence → production → recall → export (2.3s)
+  ok  7 [desktop-chrome] › tests\e2e\learning.spec.ts:84:1 › real audio, translation, bookmark, speed and offline range playback (2.6s)
+  ok  8 [desktop-chrome] › tests\e2e\learning.spec.ts:151:1 › independent tabs receive changes and deletion removes persisted user state (1.1s)
+  ok  9 [desktop-chrome] › tests\e2e\learning.spec.ts:180:1 › schedule export, legal video catalog and honest planned A2 (763ms)
+  ok 10 [desktop-chrome] › tests\e2e\learning.spec.ts:200:1 › return after a long break preserves achievements (650ms)
+  ok 11 [desktop-chrome] › tests\e2e\learning.spec.ts:232:1 › all primary screens fit viewport and render without runtime errors (818ms)
+  ok 12 [desktop-chrome] › tests\e2e\remaining-lessons.spec.ts:5:3 › complete real lesson a1-hello including audible prompt (3.0s)
+  ok 13 [desktop-chrome] › tests\e2e\remaining-lessons.spec.ts:5:3 › complete real lesson a1-day including audible prompt (2.9s)
+  ok 14 [desktop-chrome] › tests\e2e\remaining-lessons.spec.ts:5:3 › complete real lesson a1-cafe including audible prompt (2.9s)
+  ok 15 [mobile-chrome] › tests\e2e\cycle.spec.ts:44:1 › three adjacent lessons → three independent exits → delayed gate (6.9s)
+  ok 16 [mobile-chrome] › tests\e2e\cycle.spec.ts:94:1 › error → mandatory new example → reload → next-day transfer (1.0s)
+  ok 17 [mobile-chrome] › tests\e2e\cycle.spec.ts:125:1 › explicit legacy backup and atomic migration preserve old work (898ms)
+  ok 18 [mobile-chrome] › tests\e2e\cycle.spec.ts:155:1 › reminder permission is voluntary, settings and snooze persist (739ms)
+  ok 19 [mobile-chrome] › tests\e2e\cycle.spec.ts:178:1 › granted reminder calls browser notification once and does not repeat on state changes (1.0s)
+  ok 20 [mobile-chrome] › tests\e2e\learning.spec.ts:32:1 › diagnosis → pilot → persistence → production → recall → export (2.5s)
+  ok 21 [mobile-chrome] › tests\e2e\learning.spec.ts:84:1 › real audio, translation, bookmark, speed and offline range playback (2.8s)
+  ok 22 [mobile-chrome] › tests\e2e\learning.spec.ts:151:1 › independent tabs receive changes and deletion removes persisted user state (1.1s)
+  ok 23 [mobile-chrome] › tests\e2e\learning.spec.ts:180:1 › schedule export, legal video catalog and honest planned A2 (836ms)
+  ok 24 [mobile-chrome] › tests\e2e\learning.spec.ts:200:1 › return after a long break preserves achievements (733ms)
+  ok 25 [mobile-chrome] › tests\e2e\learning.spec.ts:232:1 › all primary screens fit viewport and render without runtime errors (1.4s)
+  ok 26 [mobile-chrome] › tests\e2e\remaining-lessons.spec.ts:5:3 › complete real lesson a1-hello including audible prompt (3.1s)
+  ok 27 [mobile-chrome] › tests\e2e\remaining-lessons.spec.ts:5:3 › complete real lesson a1-day including audible prompt (2.9s)
+  ok 28 [mobile-chrome] › tests\e2e\remaining-lessons.spec.ts:5:3 › complete real lesson a1-cafe including audible prompt (2.9s)
+  28 passed (59.6s)
+LOG: iteration2-format-check.log
+> stwift-english@0.2.0 format:check
+All matched files use Prettier code style!
+LOG: iteration2-public-guard.log
+> stwift-english@0.2.0 build:public
+PUBLIC BUILD BLOCKED: audioRightsConfirmed, independentTeacherReviewComplete, novicePilotComplete. See docs/ITERATION-2.ru.md. Local build remains available.

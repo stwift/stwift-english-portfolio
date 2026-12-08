@@ -1,0 +1,46 @@
+[
+  {
+    "modified": false,
+    "capturedOn": "2026-11-12",
+    "scenario": "all primary screens fit viewport and render without runtime errors",
+    "profile": "fresh synthetic browser profile",
+    "applicationVersion": "0.2.0",
+    "sha256": "8d234a2a54ca9e4de1632d5f3dbabd28bbe69557f1a3d071f4b2747433f5beaa",
+    "height": 1291,
+    "file": "dashboard-desktop.png",
+    "width": 1440
+  },
+  {
+    "modified": false,
+    "capturedOn": "2026-11-12",
+    "scenario": "three adjacent lessons -> three independent exits -> delayed gate",
+    "profile": "synthetic answers; saved dates advanced for retention gate",
+    "applicationVersion": "0.2.0",
+    "sha256": "4f5c8c5d65679d131be01b3ecbf0061daad17fdf0625617ca1dbcfb1d4fdb074",
+    "height": 1826,
+    "file": "course-desktop.png",
+    "width": 1440
+  },
+  {
+    "modified": false,
+    "capturedOn": "2026-11-12",
+    "scenario": "diagnosis -> pilot -> persistence -> production -> recall -> export",
+    "profile": "one completed lesson with synthetic correct answers",
+    "applicationVersion": "0.2.0",
+    "sha256": "02c8389f260c4bf7e5d21ea11da650f1ed6773cd7780909fbb956ce75adcf9fe",
+    "height": 2012,
+    "file": "progress-desktop.png",
+    "width": 1440
+  },
+  {
+    "modified": false,
+    "capturedOn": "2026-11-12",
+    "scenario": "three adjacent lessons -> three independent exits -> delayed gate",
+    "profile": "Pixel 7 emulation; synthetic answers and controlled saved dates",
+    "applicationVersion": "0.2.0",
+    "sha256": "4c8de0166eac66b91c834b8a89b900418e522470173ec4e5e6324a9f3d6ca43a",
+    "height": 5463,
+    "file": "course-mobile.png",
+    "width": 1082
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "id": "stwift-english",
+  "title": "STWIFT English",
+  "suggestedPosition": 4,
+  "integrationStatus": "prepared-not-deployed",
+  "applicationVersion": "0.2.0",
+  "evidenceDate": "2026-11-12",
+  "preparedOn": "2026-12-08",
+  "portfolioUrl": "https://github.com/stwift/stwift-english-portfolio",
+  "qaUrl": "https://github.com/stwift/stwift-english-portfolio/blob/main/docs/QA.md",
+  "screenshotsUrl": "https://github.com/stwift/stwift-english-portfolio/blob/main/docs/SCREENSHOTS.md",
+  "image": {
+    "pathInPortfolio": "assets/screenshots/dashboard-desktop.png",
+    "rawUrl": "https://raw.githubusercontent.com/stwift/stwift-english-portfolio/main/assets/screenshots/dashboard-desktop.png",
+    "width": 1440,
+    "height": 1291
+  },
+  "ru": {
+    "category": "Веб-приложение · изучение английского",
+    "status": "Локальный пилот 0.2.0",
+    "description": "Английский с разбором ошибок и повторением по расписанию. Три последовательных урока помогают перейти от первых фраз к диалогу знакомства. После ошибки приложение даёт новый пример, а через неделю после зачёта — отдельную проверку. Прогресс сохраняется в браузере.",
+    "evidence": "38 модульных и интеграционных тестов и 28 браузерных проверок пройдены в версии 0.2.0. Результаты от 12 ноября 2026 года.",
+    "primaryCta": "Посмотреть проект",
+    "secondaryCta": "Результаты проверок",
+    "imageAlt": "STWIFT English: диагностика, выбор продолжительности и план занятия на главной странице"
+  },
+  "uz": {
+    "category": "Veb-ilova · ingliz tilini o‘rganish",
+    "status": "Mahalliy sinov versiyasi 0.2.0",
+    "description": "Xatolarni tahlil qilish va jadval asosida takrorlash bilan ingliz tilini o‘rganing. Ketma-ket uchta dars ilk iboralardan tanishuv suhbatiga o‘tishga yordam beradi. Xatodan keyin ilova yangi topshiriq beradi. Bilim tekshiruvidan muvaffaqiyatli o‘tilgach, bir haftadan so‘ng qayta tekshiruv taklif qilinadi. O‘quv jarayoni brauzerda saqlanadi.",
+    "evidence": "0.2.0 versiyasida 38 ta modul va integratsiya testi hamda 28 ta brauzer tekshiruvi muvaffaqiyatli o‘tdi. Natijalar: 2026-yil 12-noyabr.",
+    "primaryCta": "Loyihani ko‘rish",
+    "secondaryCta": "Sinov natijalari",
+    "imageAlt": "STWIFT English bosh sahifasida boshlang‘ich bilim tekshiruvi, mashg‘ulot davomiyligi va o‘quv rejasi"
+  },
+  "en": {
+    "category": "Web application · English learning",
+    "status": "Local pilot 0.2.0",
+    "description": "Practise English with error explanations and scheduled recall. Three connected lessons take you from first phrases to an introductory conversation. After a mistake, the app gives you a new example. A successful assessment is followed by a new check a week later. Your progress stays in the browser.",
+    "evidence": "Version 0.2.0 passed 38 unit and integration tests and 28 browser checks. Results recorded on 12 November 2026.",
+    "primaryCta": "View project",
+    "secondaryCta": "Test results",
+    "imageAlt": "STWIFT English dashboard with a starting assessment, session duration choices and a learning plan"
+  }
+}
